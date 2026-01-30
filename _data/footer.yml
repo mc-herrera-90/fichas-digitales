@@ -1,0 +1,20 @@
+links:
+  - nombre: "Denuncias La Serena"
+    link: https://laserenaonline.cl/tag/denuncias/
+    target: "_blank"
+  - nombre: "Normas"
+    link: /normas/
+    target: "_self"
+  - nombre: Arrendar Quincho
+    link: /espacios-comunes/quincho
+    target: "_self"
+faq:
+  - name: "¿Cómo agendar un espacio común?"
+    link: /espacios-comunes/arriendo
+contacto:
+  - text: Federico Arcos 599, La Serena
+    icon: "fas fa-home"
+  - text: comite.espaciouno@gmail.com
+    icon: "fas fa-envelope"
+  - text: garita.espaciouno@gmail.com
+    icon: "fas fa-envelope"

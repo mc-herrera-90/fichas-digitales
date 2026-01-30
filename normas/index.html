@@ -1,0 +1,33 @@
+---
+layout: page
+title: "Normas generales"
+subtitle: "Informese sobre las normas que rigen el adecuado funcionamiento de nuestra comunidad"
+banner: true
+---
+
+{% capture normas %}
+<div class="row g-3 flex-column justify-content-center">
+	{% for item in site.data.normas %}
+	<div class="col" onclick="window.location.href = '{{ item.link | relative_url }}'" style="cursor: pointer;">
+		<div class="card">
+			<div class="card-header">
+				<div class="card-body">
+					<h5 class="card-title text-center">
+						<i class="{{ item.icon }}"></i> {{ item.nombre }}
+					</h5>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% endfor %}
+</div>
+{% endcapture %}
+
+{% include banner.html content=normas %}
+
+
+<div class="row">
+	<div class="col-12 col-md-7 mx-auto">
+		<img src="{{ '/assets/normas_generales.png' | relative_url }}" class="img-fluid d-block w-100">
+	</div>
+</div>

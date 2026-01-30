@@ -1,0 +1,17 @@
+# - name: Inicio
+#   link: /
+#   icon: "fa-solid fa-house"
+- name: Instrucciones
+  link: /manual/
+  icon: "fa-solid fa-list-check"
+- name: Espacio Comunes
+  link: /espacios-comunes/
+  icon: "fa-solid fa-people-group"
+# - name: Servicios
+#   link: /servicios/
+- name: Agenda
+  link: /agenda/
+  icon: "fa-solid fa-address-book"
+- name: Arriendos
+  link: /arriendos/
+  icon: "fa-solid fa-building-user"

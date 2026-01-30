@@ -1,0 +1,66 @@
+{% assign logo_file = page.logo | default: site.logo %}
+{% assign logo_url = site.assets.media | append: "/" | append: logo_file | relative_url %}
+
+<nav class="navbar bg-body sticky-top shadow-sm" id="main-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="{{ '/' | relative_url }}">
+      <img src="{{ logo_url }}" alt="logo" width="45" height="45">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end {% if page.url == '/' %}show{% endif%}" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title fs-3 text-uppercase" id="offcanvasNavbarLabel">Menú</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 list-group">
+          {% for item in site.data.navegacion %}
+          <li class="nav-item list-group-item fs-5">
+            <a aria-current="page"
+                href="{{ item.link | relative_url }}"
+                {% if page.url == item.link %}
+                 class="nav-link"
+                 {% else %}
+                 class="nav-link"
+                {% endif %}>
+               <i class="{{ item.icon }} me-2"></i>
+               {{ item.name | upcase }}
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+<hr class="my-4">
+
+<div class="accessibility-controls">
+  <p class="text-uppercase fw-semibold small mb-2">
+    Accesibilidad
+  </p>
+
+  <!-- Tema -->
+  <div class="d-flex align-items-center justify-content-between mb-3">
+    <span class="small">Tema</span>
+    <button
+      id="toggle-theme"
+      class="btn btn-outline-secondary btn-sm"
+      aria-label="Cambiar tema">
+      🌙 / ☀️
+    </button>
+  </div>
+
+  <!-- Tamaño de fuente -->
+  <div class="d-flex align-items-center justify-content-between">
+    <span class="small">Tamaño de texto</span>
+    <div class="btn-group btn-group-sm" role="group" aria-label="Tamaño de fuente">
+      <button id="font-decrease" class="btn btn-outline-secondary" aria-label="Disminuir texto">A−</button>
+      <button id="font-reset" class="btn btn-outline-secondary" aria-label="Restablecer texto">A</button>
+      <button id="font-increase" class="btn btn-outline-secondary" aria-label="Aumentar texto">A+</button>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </div>
+</nav>

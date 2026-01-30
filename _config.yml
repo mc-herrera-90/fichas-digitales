@@ -1,0 +1,14 @@
+encoding: UTF-8
+url: ""
+baseurl: ""
+title: "Fichas de arriendo | Registro y control"
+footer: "@mcherrera. Todos los derechos reservados."
+logo: "logo-fichas.webp"
+
+assets:
+  media: "/assets/media"
+
+banner:
+  enabled: true
+  default: "bg-main-light.webp"
+  gradient: "linear-gradient(50deg, rgba(223,220,181,.3), rgba(210,210,220,.2))"

@@ -1,0 +1,101 @@
+@import 'fieldset';
+@import "themes/light";
+@import "themes/dark";
+
+html {
+  @media (prefers-color-scheme: light) {
+    &:not([data-mode]),
+    &[data-mode='light'] {
+      @include theme-light;
+    }
+
+    &[data-mode='dark'] {
+      @include theme-dark;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:not([data-mode]),
+    &[data-mode='dark'] {
+      @include theme-dark;
+    }
+
+    &[data-mode='light'] {
+      @include theme-light;
+    }
+  }
+}
+
+body, #offcanvasNavbar, #main-navbar {
+  background-color: var(--main-bg);
+  color: var(--text-color);
+}
+
+.accessibility-controls {
+  font-size: 0.9rem;
+
+  button {
+    min-width: 44px; // accesibilidad táctil
+  }
+}
+
+.hero-banner h1 {
+    font-size: 48px;
+}
+
+.hero-banner .btn {
+    position: relative;
+    overflow: hidden;
+    z-index: 9;
+}
+.hero-banner .btn-primary {
+    color: #2f2f41;
+    background-color: rgba(1, 164, 121, 0.1);
+    border-color: #01a479;
+}
+.hero-banner .btn:before {
+    content: "";
+    background: #ed5561;
+    width: 4px;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    -webkit-transition: all 0.5s ease-in-out 0s;
+    -moz-transition: all 0.5s ease-in-out 0s;
+    -ms-transition: all 0.5s ease-in-out 0s;
+    -o-transition: all 0.5s ease-in-out 0s;
+    transition: all 0.5s ease-in-out 0s;
+}
+
+
+#flex_banner {
+    flex-direction: column-reverse;
+}
+
+h2, h3 {
+}
+h2 {
+    margin: 25px 0 !important;
+    color: #20B2AA !important;
+}
+
+.hero-banner .btn:hover:before {
+    width: 100%;
+}
+.hero-banner  {
+    img {
+        display: none;
+    }
+}
+.carousel-control-prev, .carousel-control-next {
+    // visibility: hidden;
+    visibility: visible;
+}
+
+img {
+    max-width: 100%;
+}
+
+@import 'media_queries';

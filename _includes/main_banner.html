@@ -1,0 +1,32 @@
+{% if site.banner.enabled %}
+{% assign banner_file = page.banner | default: site.banner.default %}
+{% assign banner_url = site.assets.media | append: "/" | append: banner_file | relative_url %}
+
+<section
+  class="hero-banner mb-4"
+  style="
+    min-height: 100vh;
+    padding: 120px 0;
+    background:
+      {% if site.banner.gradient %}
+        {{ site.banner.gradient }},
+      {% endif %}
+      url('{{ banner_url }}') center / contain no-repeat;
+  "
+>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h2 class="mt-3 text-uppercase text-light p-2 rounded"
+            style="width: fit-content; backdrop-filter: blur(15px);">
+          
+        </h2>
+
+        <p class="lead text-secondary fs-4 bg-light d-inline p-2 rounded mt-4">
+         Registro y control administrativo.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}

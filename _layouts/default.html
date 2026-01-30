@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-ES" }}">
+<head>
+	<title>{{ site.title }}</title>
+	{% include headers.html %}
+	<!-- Jquery -->
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"
+	integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+</head>
+<body>
+	{% include navigation.html %}
+	{{ content }}
+	{% include footer.html %}
+	<!-- Momentjs -->
+	<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.9.0/moment-with-locales.min.js"></script>
+	<!-- Plugin -->
+	<script src="https://unpkg.com/gijgo@1.9.14/js/gijgo.min.js" type="text/javascript"></script>
+	<script src="https://unpkg.com/gijgo@1.9.14/js/messages/messages.es-es.js" type="text/javascript"></script>
+	<script src="{{ '/assets/plugin/jquery.magnify.js' | relative_url }}"></script>
+	<script src="{{ '/assets/plugin/jquery.magnify-mobile.js' | relative_url }}"></script>
+	<script>
+		const configZoom = {
+			magnifiedWidth: 1700,
+			magnifiedHeight: 1700,
+			touchBottomOffset: 90
+		}
+		function switchPic(src, width=1700, height=1700) {
+			const img = $('.zoom')
+			img.attr("src", src);
+			img.attr("data-magnify-src", src);
+			img.magnify({
+				magnifiedWidth: width,
+				magnifiedHeight: height,
+				touchBottomOffset: 90
+			})
+		}
+		$(document).ready(function () {
+			$('.zoom').magnify(configZoom);
+		});
+	</script>
+	<!-- Bootstrap 5 js -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+	<!-- Plugin Bootstrap select -->
+	<script src="{{ "/assets/plugin/bootstrap-select.min.js" | relative_url }}" type="module"></script>
+	<!-- JSPDF -->
+	<script src="https://unpkg.com/jspdf@latest/dist/jspdf.umd.min.js"></script>
+	<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/1.5.3/jspdf.debug.js"></script> -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.3.2/html2canvas.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/signature_pad@2.3.2/dist/signature_pad.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+	<!-- FONTAWESOME -->
+	<script src="https://kit.fontawesome.com/6b8f0c7049.js" crossorigin="anonymous"></script>
+	{% if page.libs %}
+	{% for lib in page.libs %}
+	<script src="{{ lib }}"></script>
+	{% endfor %}
+	{% endif %}
+	<script src="{{ "/assets/scripts/main.js" | relative_url }}" type="module"></script>
+
+	{% if page.precarga %}
+	<script src="{{ "/assets/scripts/pre-carga.js" | relative_url }}"></script>
+	{% endif %}
+	<script src="{{ "/assets/js/accessibility.js" | relative_url }}"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!-- Hero Banner Section -->
+<section class="hero-banner" style="margin-top: 80px;">
+    <div class="container">
+        <div class="row align-items-center justify-content-between" id="flex_banner">
+            <div class="col-lg-5">
+                {% if include.content %}
+                {{ include.content }}
+                {% else %}
+                <img src="{{ page.bannerimg | relative_url }}" alt="pic" class="img-fluid" />
+                {% endif %}
+            </div>
+            <div class="col-lg-6">
+                <h2 class="display-4 fw-bold" style="color:lightseagreen">{{ page.title | upcase }}</h2>
+                <p class="lead text-secondary mt-t fs-4 fw-bold">{{ page.subtitle }}</p>
+            </div>
+        </div>
+    </div>
+</section>

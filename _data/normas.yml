@@ -1,0 +1,53 @@
+- nombre: Quincho
+  icon: "fa-solid fa-house-chimney"
+  link: /normas/quincho
+  lista:
+    - Dejar limpio y ordenado, lleva tú basura a la sala de entrada del condominio.
+    - Si guardia lo recibe sucio, será infraccionado con multa.
+    - Cuidar el mobiliario, es su responsabilidad.
+    - Su uso es exclusivo de residente con sus gastos comunes al día, en ningún caso propietarios que no vivan aquí.
+    - Uso solo para residentes con sus gastos comunes al día.En ningún caso propietarios que no vivan aquí.
+    - Uso solo para residentes, visitas maximo 5 personas, quincho no es para eventos.
+    - El uso de música a volumen bajo, acorde al reglamento interno, no perturbando el descanso de los residentes, de lo contrario serán notificados.
+    - El Quincho es un espacio común y se aplican todas las normas y reglas internas del condominio.
+    - Prohibido fumar marihuana.
+  bloques:
+    - bloque: "bloque_1"
+      horario: "9:00 A 12:00 HORAS"
+      nombre: "Bloque 1"
+      active: true
+    - bloque: "bloque_2"
+      horario: "13:00 A 16:00 HORAS"
+      nombre: "Bloque 2"
+    - bloque: "bloque_3"
+      horario: "17:00 A 20:00 HORAS"
+      nombre: "Bloque 3"
+- nombre: Bicicleta
+  icon: "fa-solid fa-bicycle"
+  link: /normas/bicicletas
+  lista:
+      - El estacionamiento de las bicicletas se realizará exclusivamente en el bicicletero instalado para este efecto (<strong class="text-danger">se prohibe dejar bicicletas en cualquier otro sector del condominio</strong>)
+      - "En el bicicletero se deben contemplar las siguientes normas:\n
+        <ul>
+          <li>Las bicicletas deben quedar amarradas con cadena en bicicletero.</li>
+          <li>Las cadenas u otro elementos de afianzamiento de seguridad deben instalarse entre el marco y una de sus ruedas.</li>
+          <li>Cada propietario es responsable de mantener su bicicleta en buen estado de funcionamiento y apariencia.</li>
+          <li>Se prohibe el almacenamiento de bicicletas en mal estado, abandonadas o desarmadas en las áreas designadas.<br><strong>La administración del condominio tendrá el derecho de retirar y disponer de dichas bicicletas si no son reclamadas en un plazo razonable.</strong></li>
+          <li>Se recomienda encarecidamente utilizar candados o sistemas de seguridad adecuados para evitar el robo de bicicletas.</li>
+          <li><strong class='text-danger'>El condominio no se hace responsable por robos o daños a las bicicletas</strong>.</li>
+        </ul>"
+      - Está prohibido bloquear pasillos, escaleras, salidas de emergencias con bicicletas (<strong>Notificación - Multa</strong>). Estos espacios deben mantenerse libres de obstáculos para garantizar la seguridad de todos los residentes. 
+- nombre: Estacionamientos
+  icon: "fa-solid fa-car"
+- nombre: Piscina
+  icon: "fa-solid fa-person-swimming"
+  link: /normas/piscina
+  lista:
+    - Prohibido la ingesta de bebidas alcohólicas.
+    - Prohibido fumar.
+    - Prohibido el ingreso de mascotas.
+    - Los niños deben ser supervisado en todo momento por sus padres.
+    - "Prohibido la practica de actividades riesgosas o molestas en la piscina (Ej: salpicar agua)"
+- nombre: Ruidos molestos
+  icon: "fa-solid fa-bullhorn"
+  link: /normas/ruidos-molestos
